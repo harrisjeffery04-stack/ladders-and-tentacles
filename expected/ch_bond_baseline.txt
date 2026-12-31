@@ -1,0 +1,24 @@
+alpha = 1.747e+10 1/m  (expect ~2e10)
+============================================================
+C-H BOND BASELINE (Morse oscillator)
+============================================================
+reduced mass : 0.9300 amu
+well depth   : 38000 cm^-1
+harmonic we  : 2900 cm^-1   <-- C-H INVARIANT
+bound states : 22
+------------------------------------------------------------
+vibrational ladder, cm^-1 above well bottom:
+  v=0:    1436.2
+  v=1:    4225.5   gap  2789.3
+  v=2:    6904.2   gap  2678.7
+  v=3:    9472.2   gap  2568.1
+  v=4:   11929.8   gap  2457.6
+  v=5:   14277.2   gap  2347.3
+  v=6:   16514.6   gap  2237.4
+  v=7:   18642.5   gap  2127.9
+  v=8:   20661.4   gap  2018.9
+  v=9:   22571.5   gap  1910.1
+------------------------------------------------------------
+Gaps shrink as it climbs = anharmonicity = bond softening
+toward dissociation. v0->v1 gap = the C-H IR peak.
+saved grid, potential, first 10 wavefunctions for next step

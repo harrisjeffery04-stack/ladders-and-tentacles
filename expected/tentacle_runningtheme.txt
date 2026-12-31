@@ -1,0 +1,61 @@
+======================================================================
+TENTACLE #4 — THE ATOM'S RUNNING THEME (measured extent)
+======================================================================
+The theme = satiation-seeking. The EXTENT = the measured gap.
+
+--- H ---
+  MEASURED: valence=1  gap=1  bond_capacity=1  EN=2.2  eagerness_extent=1
+  NARRATIVE: H carries a gap of 1: it is mildly short of a full shell. Its running theme is to close that gap. It can reach out 1 way(s) to satiate. With electronegativity 2.2, it pulls gently to draw the electrons it lacks. The theme runs exactly as far as the gap: 1 unit(s) of hunger, no more, no less.
+  SOURCE CHECK: PASSED. Narrative stays within what the physics licenses.
+
+--- C ---
+  MEASURED: valence=4  gap=4  bond_capacity=4  EN=2.55  eagerness_extent=4
+  NARRATIVE: C carries a gap of 4: it is strongly short of a full shell. Its running theme is to close that gap. It can reach out 4 way(s) to satiate. With electronegativity 2.55, it pulls with moderate force to draw the electrons it lacks. The theme runs exactly as far as the gap: 4 unit(s) of hunger, no more, no less.
+  SOURCE CHECK: PASSED. Narrative stays within what the physics licenses.
+
+--- N ---
+  MEASURED: valence=5  gap=3  bond_capacity=3  EN=3.04  eagerness_extent=3
+  NARRATIVE: N carries a gap of 3: it is strongly short of a full shell. Its running theme is to close that gap. It can reach out 3 way(s) to satiate. With electronegativity 3.04, it pulls hard to draw the electrons it lacks. The theme runs exactly as far as the gap: 3 unit(s) of hunger, no more, no less.
+  SOURCE CHECK: PASSED. Narrative stays within what the physics licenses.
+
+--- O ---
+  MEASURED: valence=6  gap=2  bond_capacity=2  EN=3.44  eagerness_extent=2
+  NARRATIVE: O carries a gap of 2: it is moderately short of a full shell. Its running theme is to close that gap. It can reach out 2 way(s) to satiate. With electronegativity 3.44, it pulls hard to draw the electrons it lacks. The theme runs exactly as far as the gap: 2 unit(s) of hunger, no more, no less.
+  SOURCE CHECK: PASSED. Narrative stays within what the physics licenses.
+
+--- F ---
+  MEASURED: valence=7  gap=1  bond_capacity=1  EN=3.98  eagerness_extent=1
+  NARRATIVE: F carries a gap of 1: it is mildly short of a full shell. Its running theme is to close that gap. It can reach out 1 way(s) to satiate. With electronegativity 3.98, it pulls hard to draw the electrons it lacks. The theme runs exactly as far as the gap: 1 unit(s) of hunger, no more, no less.
+  SOURCE CHECK: PASSED. Narrative stays within what the physics licenses.
+
+--- Cl ---
+  MEASURED: valence=7  gap=1  bond_capacity=1  EN=3.16  eagerness_extent=1
+  NARRATIVE: Cl carries a gap of 1: it is mildly short of a full shell. Its running theme is to close that gap. It can reach out 1 way(s) to satiate. With electronegativity 3.16, it pulls hard to draw the electrons it lacks. The theme runs exactly as far as the gap: 1 unit(s) of hunger, no more, no less.
+  SOURCE CHECK: PASSED. Narrative stays within what the physics licenses.
+
+--- S ---
+  MEASURED: valence=6  gap=2  bond_capacity=2  EN=2.58  eagerness_extent=2
+  NARRATIVE: S carries a gap of 2: it is moderately short of a full shell. Its running theme is to close that gap. It can reach out 2 way(s) to satiate. With electronegativity 2.58, it pulls with moderate force to draw the electrons it lacks. The theme runs exactly as far as the gap: 2 unit(s) of hunger, no more, no less.
+  SOURCE CHECK: PASSED. Narrative stays within what the physics licenses.
+
+--- Ne ---
+  MEASURED: valence=8  gap=0  bond_capacity=0  EN=None  eagerness_extent=0
+  NARRATIVE: Ne has a full shell. Its gap is 0. The running theme of satiation-seeking does not run here — it is already sated. It seeks nothing; it is the still point.
+  SOURCE CHECK: PASSED. Narrative stays within what the physics licenses.
+
+======================================================================
+THE RUNNING THEME ACROSS THE SLICE (ranked by eagerness extent):
+  C   gap=4 ####      <-- 4 gaps: the MAXIMALLY eager builder (the great connector)
+  N   gap=3 ###     
+  O   gap=2 ##      
+  S   gap=2 ##      
+  H   gap=1 #       
+  F   gap=1 #       
+  Cl  gap=1 #       
+  Ne  gap=0           <-- gap 0: sated, the still point (theme does not run)
+======================================================================
+READING: carbon sits at maximum extent (gap=4) among the common
+builders — its running theme runs the FURTHEST. This is WHY carbon
+is the backbone of organic chemistry: the most ways to satiate =
+the most structures it can build. The theme's extent IS measurable,
+and it predicts carbon's role. Source confirms the narrative.

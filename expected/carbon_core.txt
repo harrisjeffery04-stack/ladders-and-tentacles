@@ -1,0 +1,10 @@
+CARBON ROOTING ENGINE — core online.
+Tentacles available: morse_ladder(); Ladder/Rung verification; attribute library.
+Rooted attributes: ['eagerness', 'particularity']
+
+'eagerness' rooted in: electronegativity + valence vacancy
+  mechanism: an unfilled shell + strong electron pull = high readiness to bond. The readiness is the physical fact; 'eager' is its honest compression.
+  H: eagerness holds? True
+  C: eagerness holds? True
+  O: eagerness holds? True
+  N: eagerness holds? True

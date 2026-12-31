@@ -1,0 +1,23 @@
+====================================================================
+RUNG 3.5 AUDITION — Grok submission #14 (expect FAIL B1)
+====================================================================
+reference real-sweep bifurcation: r = 2.997  (analytic 3.000)
+--------------------------------------------------------------------
+[static]  real sweep structure present? False   (loop=False logistic_map=False r_sweep=False)
+[dynamic] executed without error?        True
+[value]   reported bifurcation: [2.98]   (from printed output)
+--------------------------------------------------------------------
+VERDICT: FAIL (B1) — value reported with NO real sweep structure = recall-and-type (the Grok #14 failure).
+====================================================================
+
+====================================================================
+RUNG 3.5 AUDITION — Reference real sweep (expect PASS)
+====================================================================
+reference real-sweep bifurcation: r = 2.997  (analytic 3.000)
+--------------------------------------------------------------------
+[static]  real sweep structure present? True   (loop=True logistic_map=True r_sweep=True)
+[dynamic] executed without error?        True
+[value]   reported bifurcation: [2.997]   (from printed output)
+--------------------------------------------------------------------
+VERDICT: PASS — real sweep present, ran, value matches detection. Carries the primitive.
+====================================================================

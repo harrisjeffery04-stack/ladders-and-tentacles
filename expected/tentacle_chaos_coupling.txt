@@ -1,0 +1,27 @@
+==================================================================
+TENTACLE #7 — COUPLING UNDER CHAOS (Lorenz, the Plinko test)
+==================================================================
+capture_frac = fraction of 60 random starts that land the template slot
+------------------------------------------------------------------
+       K |  capture | regime
+------------------------------------------------------------------
+     0.0 |     0.00 | CHAOS WINS (weak bias)
+     0.5 |     0.02 | CHAOS WINS (weak bias)
+     1.0 |     0.98 | TEMPLATE DETERMINES (slot locked)
+     2.0 |     1.00 | TEMPLATE DETERMINES (slot locked)
+     4.0 |     1.00 | TEMPLATE DETERMINES (slot locked)
+     7.0 |     1.00 | TEMPLATE DETERMINES (slot locked)
+    10.0 |     1.00 | TEMPLATE DETERMINES (slot locked)
+    15.0 |     1.00 | TEMPLATE DETERMINES (slot locked)
+    25.0 |     1.00 | TEMPLATE DETERMINES (slot locked)
+------------------------------------------------------------------
+CROSSOVER at K >= 1.0: above this the template DETERMINES the
+outcome despite the chaos; below it, chaos wins. This is the Plinko
+verdict — coupling determines IFF it exceeds the chaotic spread.
+
+READING: The two-regime structure is REAL and MEASURABLE. A coupling
+template does not automatically determine a chaotic outcome — it must
+exceed a threshold. Below: a story about a slot the chaos controls.
+Above: genuine determination. The sim tells you which side you're on.
+(This is why voiced-om WORKS: it couples above threshold to the vagal
+attractor. Same principle, validated structure.)

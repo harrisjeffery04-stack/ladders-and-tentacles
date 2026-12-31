@@ -1,0 +1,34 @@
+==================================================================
+DEATH ENGINE — broken down, forced, tiered
+==================================================================
+
+CASCADE — death propagates DOWN the rungs at different times:
+   t+  0 min  circulation stops (clinical death)
+   t+  0 min  cortical activity ceases (isoelectric EEG)
+   t+  4 min  neurons begin irreversible injury
+   t+ 10 min  whole-brain death
+   t+ 60 min  most organ tissue non-viable (warm)
+   t+   4 hr  cellular death widespread
+   t+  7 day  DNA still recoverable (remnant)
+   -> 'death' blurs a CASCADE into one word. Each rung is its own collapse.
+
+IRREVERSIBILITY test (death vs recoverable collapse):
+  anesthesia dip: RECOVERABLE COLLAPSE (dropped below threshold but recovered) — NOT death
+  terminal:       DEATH (drift past recovery threshold, sustained, no return)
+  hibernation:    RECOVERABLE COLLAPSE (dropped below threshold but recovered) — NOT death
+
+ENTROPY-MAINTENANCE state:
+  living: MAINTAINING (100% of baseline) — holding the form
+  dying:  FAILING (20%) — maintenance collapsing
+  dead:   CEASED (1%) — relaxing to equilibrium
+
+REMNANT (invariant past the transient):
+   TRANSIENT DEAD, INVARIANT PERSISTS: gene copied into offspring (phi persists indefinitely); DNA still recoverable in remains (phi persists briefly)
+
+==================================================================
+BANKED (forceable): death = cessation of entropy-maintenance + a CASCADE
+of eigenform-collapses down the rungs at different measured times, defined
+by IRREVERSIBILITY (vs recoverable collapse: sleep/anesthesia/hibernation),
+with the INVARIANT (gene) often persisting past the dead transient.
+THE HOLE (not claimed): what happens to the SUBJECT/experiencer. Inherited
+from consciousness — subjecthood was never earned, so its end can't be measured.

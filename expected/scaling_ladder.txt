@@ -1,0 +1,64 @@
+========================================================================
+SCALING LADDER — RBTT TEMPLATING ACROSS ORDERS OF ORGANIZATION
+========================================================================
+
+LEVEL 0 — quantum field   [<1e-15 m]
+  template (what must be present): quantized excitations, conserved quantum numbers
+  attributes that live here:       spin, charge, mass
+  new capacity gained: existence of stable particles
+
+LEVEL 1 — atom   [~1e-10 m]
+  template (what must be present): nucleus (Z), electron shells, valence gap
+  attributes that live here:       eagerness(gap), identity(Z), coupling(spin/dipole)
+  >>> MAGNITUDE TRANSITION: particles bind into stable identity-bearing units
+  new capacity gained: chemical identity
+
+LEVEL 2 — molecule   [~1e-9 m]
+  template (what must be present): bonds, geometry, shared electrons
+  attributes that live here:       reactivity(pi/saturation), polarity, stability
+  >>> MAGNITUDE TRANSITION: atomic valence-template insufficient: must add BONDS+GEOMETRY
+  new capacity gained: structure, reactivity, information in arrangement
+
+LEVEL 3 — macromolecule/polymer   [~1e-8..1e-6 m]
+  template (what must be present): repeating units, sequence, folding
+  attributes that live here:       sequence-information, conformation, catalytic-shape
+  >>> MAGNITUDE TRANSITION: molecular template insufficient: must add SEQUENCE (order matters)
+  new capacity gained: stored information, specific catalysis (enzymes)
+
+LEVEL 4 — self-organizing system   [~1e-7..1e-5 m]
+  template (what must be present): compartment(membrane), energy gradient, cycles
+  attributes that live here:       boundary(self/not-self), metabolism-protocycle, autocatalysis
+  >>> MAGNITUDE TRANSITION: polymer template insufficient: must add a BOUNDARY + ENERGY FLOW
+  new capacity gained: maintained disequilibrium, self/environment distinction
+
+LEVEL 5 — **INANIMATE/ANIMATE WALL**   [~1e-6 m]
+  template (what must be present): self-maintenance, self-replication, heredity+variation
+  attributes that live here:       homeostasis, reproduction, evolvability
+  >>> MAGNITUDE TRANSITION: self-organizing template insufficient: must add REPLICATION WITH HEREDITY. This is the abiogenesis threshold — the OPEN question.
+  new capacity gained: LIFE: a system that maintains, copies, and evolves itself
+
+LEVEL 6 — single cell (established life)   [~1e-6..1e-5 m]
+  template (what must be present): genome, metabolism, membrane, replication machinery
+  attributes that live here:       autopoiesis, inheritance, adaptation
+  >>> MAGNITUDE TRANSITION: the wall is CROSSED: all life-template elements co-present+integrated
+  new capacity gained: autonomous living organism
+
+========================================================================
+THE TRANSITIONS (where one template breaks into the next order):
+  L1 atom: particles bind into stable identity-bearing units
+  L2 molecule: atomic valence-template insufficient: must add BONDS+GEOMETRY
+  L3 macromolecule/polymer: molecular template insufficient: must add SEQUENCE (order matters)
+  L4 self-organizing system: polymer template insufficient: must add a BOUNDARY + ENERGY FLOW
+  L5 **INANIMATE/ANIMATE WALL**: self-organizing template insufficient: must add REPLICATION WITH HEREDITY. This is the abiogenesis threshold — the OPEN question.
+  L6 single cell (established life): the wall is CROSSED: all life-template elements co-present+integrated
+========================================================================
+READING:
+ * Each transition = the prior template becoming INSUFFICIENT, forcing
+   a new template with new attributes. THAT discontinuity is the wall.
+ * The big wall (L5, inanimate->animate) is marked as the OPEN question
+   it scientifically is (abiogenesis): the template requires REPLICATION
+   WITH HEREDITY+VARIATION on top of self-organization. Science has the
+   pieces (membranes, autocatalysis, RNA-world) but not the full crossing.
+ * HONEST: this ladder MAPS the templates and marks the walls. It does
+   NOT derive life. The value is the MAP: where attributes must
+   reorganize = where a new order begins. That's the scaling instrument.

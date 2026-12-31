@@ -1,0 +1,32 @@
+================================================================
+TENTACLE #2 — DECAY / REMNANT-PERSISTENCE
+================================================================
+bond            : C-H
+invariant freq  : 2900 cm^-1  (the remnant identity)
+v0->v1 emission : 2789.3 cm^-1  (what gets emitted on decay)
+----------------------------------------------------------------
+RADIATIVE channel (spontaneous emission of an IR photon):
+  transition dipole : 0.1 Debye (typical IR-active C-H)
+  Einstein A (rate) : 6.806e+01  1/s
+  radiative lifetime: 14.693 ms
+----------------------------------------------------------------
+REMNANT PERSISTENCE  N(t)=exp(-t/tau):
+  the AMOUNT fades; the IDENTITY (frequency) is retained in emission
+  t= 0.0 tau   N=1.000  ##############################
+  t= 0.5 tau   N=0.607  ##################
+  t= 1.0 tau   N=0.368  ###########
+  t= 1.5 tau   N=0.223  ######
+  t= 2.0 tau   N=0.135  ####
+  t= 2.5 tau   N=0.082  ##
+  t= 3.0 tau   N=0.050  #
+  t= 3.5 tau   N=0.030  
+  t= 4.0 tau   N=0.018  
+----------------------------------------------------------------
+THE REMNANT (what survives the dimensional shift):
+  Excite the bond -> energy enters -> bond decays in AMPLITUDE
+  but every emitted photon carries 2789 cm^-1 — the INVARIANT.
+  The amount decays (tau persistence). The IDENTITY does not.
+  => remnant = the fingerprint frequency. The attractor the fold
+     returns to. 'One appearing across levels', made literal in decay.
+----------------------------------------------------------------
+RESULTS: {'fingerprint_cm': '2.9000e+03', 'emission_cm': '2.7893e+03', 'einstein_A_per_s': '6.8061e+01', 'radiative_lifetime_s': '1.4693e-02'}

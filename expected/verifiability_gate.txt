@@ -1,0 +1,41 @@
+==========================================================================================
+VERIFIABILITY GATE — sorts engines by whether their inputs meet CARBON'S standard
+==========================================================================================
+
+[FORCING]  carbon_engine
+    Every verdict input traces to a fixed public answer key with zero discretion. Can EARN. Curation = a checkable lie. (carbon-class)
+
+[FORCING]  bcc_injection_harness
+    Every verdict input traces to a fixed public answer key with zero discretion. Can EARN. Curation = a checkable lie. (carbon-class)
+
+[REJECT-ONLY]  propulsion_gate
+    Rejection rests on an external law/answer-key (uncuratable), but at least one EARN input is author-discretion. Can reliably say NO; CANNOT earn a YES. Cap at PROVISIONAL for positive claims.
+
+[REJECT-ONLY]  demarcation_gate
+    Rejection rests on an external law/answer-key (uncuratable), but at least one EARN input is author-discretion. Can reliably say NO; CANNOT earn a YES. Cap at PROVISIONAL for positive claims.
+
+[NOT-FORCING]  structural_match_gate
+    No verdict input has a fixed public zero-discretion key — every input is author judgment. Printer/taxonomy. Cap at PROVISIONAL/UNGATED; cannot earn.
+
+[REJECT-ONLY]  collider_gate
+    Rejection rests on an external law/answer-key (uncuratable), but at least one EARN input is author-discretion. Can reliably say NO; CANNOT earn a YES. Cap at PROVISIONAL for positive claims.
+
+[NOT-FORCING]  telos_overlay_gate
+    No verdict input has a fixed public zero-discretion key — every input is author judgment. Printer/taxonomy. Cap at PROVISIONAL/UNGATED; cannot earn.
+
+[NOT-FORCING]  governance_ladder / soft taxonomy
+    No verdict input has a fixed public zero-discretion key — every input is author judgment. Printer/taxonomy. Cap at PROVISIONAL/UNGATED; cannot earn.
+
+==========================================================================================
+THE SORT (the honest map after the 4th death)
+==========================================================================================
+  FORCING (can EARN, carbon-class):  ['carbon_engine', 'bcc_injection_harness']
+  REJECT-ONLY (can say NO, not YES):  ['propulsion_gate', 'demarcation_gate', 'collider_gate']
+  NOT-FORCING (cap PROVISIONAL):       ['structural_match_gate', 'telos_overlay_gate', 'governance_ladder / soft taxonomy']
+
+  ANSWER to the open question (Entry 078): soft-domain engines have NO fixed public zero-discretion
+  answer key, so they are NOT-FORCING or at best REJECT-ONLY. They CANNOT earn a positive claim.
+  This is not fixable by better arithmetic — it's the absence of an external answer key. The honest
+  permanent status: soft engines REJECT (catch contradiction/conservation/published-null) but never
+  EARN. Only carbon-class engines (fixed public key, zero discretion) earn.
+

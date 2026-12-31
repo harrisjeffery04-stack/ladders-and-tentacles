@@ -1,0 +1,11 @@
+[engine] wrote 49 elements to carbon_engine.db in 0.001s
+======================================================================
+CARBON ENGINE — SUMMARY
+======================================================================
+Most eager (largest gap): Li(7), Na(7), K(7), Rb(7), Cs(7), Be(6), Mg(6), Ca(6)
+Still points (gap 0, inert/noble): He, Ne, Ar, Kr, Xe
+
+Spin-couplable (NMR-active isotope): 25: H, Li, Be, B, N, F, Na, Al, P, Cl, K, Sc, V, Mn, Co, Cu, Ga, As, Br, Rb, Ag, I, Cs, Pt, Au
+Spin-SILENT main-group (need isotope/electron-spin/OAM): He, C, O, Ne, Mg, Si, S, Ar, Ca, Ge, Se, Kr, Sr, Xe, Ba, Pb
+
+Most bonding capacity (builder rank): C(4), Si(4), Ge(4), Pb(4), B(3)

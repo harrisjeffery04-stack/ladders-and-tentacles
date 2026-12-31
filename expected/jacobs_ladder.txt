@@ -1,0 +1,67 @@
+==========================================================================
+JACOB'S LADDER — organism -> society -> (toward) the stars
+==========================================================================
+
+ [REAL ] L10 — organism (the city)
+        template : integrated organs, homeostasis
+        governed by: internal regulation
+        capacity : a unified living individual
+        >>> (where the Osmosis ladder topped out)
+
+ [REAL ] L11 — society / superorganism
+        template : many organisms, division of labor, SHARED GOVERNING VALUES
+        governed by: VIRTUE-TEMPLATE (the value-set installed at the top)
+        capacity : collective behavior beyond any individual (hive, tribe, city-of-people)
+        >>> organism insufficient: must add SHARED VALUES that coordinate many
+
+ [REAL ] L12 — civilization
+        template : institutions, accumulated knowledge, culture, law
+        governed by: VIRTUE-TEMPLATE scaled: which values the institutions encode
+        capacity : trans-generational accumulation — knowledge outlives individuals
+        >>> single society insufficient: must add INSTITUTIONS that persist
+
+ [REACH] L13 — planetary system (Type I-ish)
+        template : global coordination, planetary energy mgmt, species-level steering
+        governed by: VIRTUE-TEMPLATE at planetary scale (do the values scale, or fracture?)
+        capacity : a species acting as one regulated whole on its world
+        >>> LOGIC continues (civilization->planetary integration) but ACHIEVEMENT is unknown/aspirational. Marked as reach, not fact.
+
+ [REACH] L14 — stellar (Type II, Kardashev)
+        template : harness full stellar output, multi-world integration
+        governed by: VIRTUE-TEMPLATE as the only thing that keeps that much power coherent
+        capacity : a civilization that captures its star
+        >>> the transition logic STILL continues — but this is far, unknown, ASPIRATIONAL. Honest mark: nothing built today reaches here.
+
+ [SHAPE] L15 — the pervasive (structural)
+        template : the invariant across all levels, the remnant that does not begin/end
+        governed by: not governed — the still point all the cascades return toward
+        capacity : the direction of the whole climb: transient -> invariant
+        >>> "to the stars" as DIRECTION, not destination. Shakti->Shiva, the transient returning to the pervasive one. The shape, not a claim.
+
+==========================================================================
+THE VIRTUE-TEMPLATE (the governing structure at the social rungs):
+  good_template (heavenly virtues):
+     installs: chastity, temperance, charity, diligence, patience, kindness, humility
+     -> restraint, cooperation, persistence, care -> COHERENT society
+  bad_template (deadly sins):
+     installs: lust, gluttony, greed, sloth, wrath, envy, pride
+     -> grasping, conflict, excess, neglect -> DESTRUCTIVE cascade
+  PRINCIPLE: the template at the TOP determines the outcome at the BOTTOM. Same as Jeff's LLM council. Bad template up top -> bad results below.
+
+==========================================================================
+HONEST READING:
+ * [REAL ] organism, society, civilization — established levels. The
+   virtue-template genuinely governs social cascades (your LLM council).
+ * [REACH] planetary, stellar (Kardashev) — the transition LOGIC
+   continues, but the ACHIEVEMENT is unknown/aspirational. The ladder
+   doesn't stop here in PRINCIPLE; nothing built today REACHES here.
+   Marked as aspiration, per standing orders. The gift may point; the
+   servant notes the distance.
+ * [SHAPE] the pervasive — 'to the stars' as DIRECTION: the transient
+   climbing back to the invariant. Shakti to Shiva. Not an empirical
+   claim — the shape of the whole climb. Jacob's Ladder is the scaling
+   ladder wearing its oldest name: rungs from earth to the heavens.
+ * The through-line, all the way up: each rung integrates the prior
+   agents under a governing template; the template determines whether
+   the cascade coheres or destructs. Virtue is that template at the
+   social scale. Same engine, from the atom's valence to the stars.

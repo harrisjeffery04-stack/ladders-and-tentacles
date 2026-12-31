@@ -1,0 +1,38 @@
+--- H ---
+  proton_number_Z    = 1         [measured]
+  neutron_number     = 0         [A - Z (parameter-free)]
+  nuclear_spin_I     = 0.5       [measured]
+  nmr_couples        = True      [DERIVED from spin>0 (not asserted)]
+  valence_gap        = None      [octet target - valence (NULL if no valence datum)]
+--- C ---
+  proton_number_Z    = 6         [measured]
+  neutron_number     = 6         [A - Z (parameter-free)]
+  nuclear_spin_I     = 0.0       [measured]
+  nmr_couples        = False     [DERIVED from spin>0 (not asserted)]
+  valence_gap        = 4         [octet target - valence (NULL if no valence datum)]
+--- C13 ---
+  proton_number_Z    = 6         [measured]
+  neutron_number     = 7         [A - Z (parameter-free)]
+  nuclear_spin_I     = 0.5       [measured]
+  nmr_couples        = True      [DERIVED from spin>0 (not asserted)]
+  valence_gap        = 4         [octet target - valence (NULL if no valence datum)]
+--- N ---
+  proton_number_Z    = 7         [measured]
+  neutron_number     = 7         [A - Z (parameter-free)]
+  nuclear_spin_I     = 1.0       [measured]
+  nmr_couples        = True      [DERIVED from spin>0 (not asserted)]
+  valence_gap        = 3         [octet target - valence (NULL if no valence datum)]
+--- O ---
+  proton_number_Z    = 8         [measured]
+  neutron_number     = 8         [A - Z (parameter-free)]
+  nuclear_spin_I     = 0.0       [measured]
+  nmr_couples        = False     [DERIVED from spin>0 (not asserted)]
+  valence_gap        = 2         [octet target - valence (NULL if no valence datum)]
+--- F ---
+  proton_number_Z    = 9         [measured]
+  neutron_number     = 10        [A - Z (parameter-free)]
+  nuclear_spin_I     = 0.5       [measured]
+  nmr_couples        = True      [DERIVED from spin>0 (not asserted)]
+  valence_gap        = 1         [octet target - valence (NULL if no valence datum)]
+
+PASS — 12C NMR-silent, 13C NMR-active (derived from measured spin), gaps match octet rule.

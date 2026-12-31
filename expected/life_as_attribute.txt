@@ -1,0 +1,47 @@
+============================================================================
+LIFE AS AN ATTRIBUTE — conditional expression on planetary bodies
+============================================================================
+Conditions gating the attribute: liquid_solvent, energy_gradient, organic_chemistry, stable_time, protection
+
+  Earth        [#####] 5/5
+               all conditions met -> life-attribute EXPRESSED (established)
+  Europa       [#####] 5/5
+               subsurface ocean under ice; tidal heating; shielded. HIGH conditions -> prime target
+  Enceladus    [#####] 5/5
+               plume of water+organics from subsurface ocean. HIGH conditions -> prime target
+  Titan        [#####] 5/5
+               liquid methane seas + rich organics (non-water chemistry). HIGH but EXOTIC
+  Mars(past)   [####.] 4/5
+               past liquid water confirmed; organics found; lost magnetic shield. PARTIAL -> open question
+  Mars(now)    [###..] 3/5
+               briny traces only; harsh surface. LOW -> subsurface remains investigated
+  Venus        [###..] 3/5
+               surface hostile; cloud-layer speculation only. LOW
+  Moon         [#....] 1/5
+               no solvent/gradient. attribute NOT expressed
+
+============================================================================
+PANSPERMIA — the transfer mechanism (real precursor evidence):
+  mechanism: organics/precursors (and possibly hardy microbes) ride asteroids/comets between bodies
+  real evidence:
+    - extremophiles survive space exposure
+    - amino acids+organics on meteorites/comets
+    - confirmed Mars->Earth meteorite transfer (material DOES move between worlds)
+  meaning: the SEEDS of the life-attribute can propagate across the ladder. life need not originate independently on each body — the attribute can SPREAD where it lands on fertile conditions. NO intention; just transfer + conditional expression.
+
+============================================================================
+READING:
+ * Life is scored here as an ATTRIBUTE rooted in measurable conditions —
+   exactly like eagerness rooted in valence-gap. Where conditions are met,
+   the attribute can express; where not, it can't. No magic category.
+ * Earth: all conditions met (expressed, established). Europa/Enceladus/
+   Titan: high conditions -> prime targets (real NASA/ESA targets). Mars:
+   partial/past -> the live open question. This MATCHES real astrobiology.
+ * Panspermia = the attribute can PROPAGATE across the ladder (seeds ride
+   between bodies). Real at the precursor level (organics DO travel; Mars
+   material DOES reach Earth). Whether whole microbes seed worlds = open.
+ * SEAM HELD (Jeff's own line): life as a FORCE/attribute that expresses
+   where conditions permit — YES. Life intending/directing itself — NO.
+   No aliens, no agency. Just life as something matter DOES under the right
+   conditions, and can spread. The attribute treatment is consistent all
+   the way from valence-eagerness to life-bearing.

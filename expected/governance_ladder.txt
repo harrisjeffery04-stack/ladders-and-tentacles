@@ -1,0 +1,61 @@
+================================================================================
+GOVERNANCE SYSTEMS — what each optimizes, its mechanism, where it breaks
+================================================================================
+The two invariants every template must survive:
+  (1) INCENTIVES — people respond to what's rewarded/punished
+  (2) KNOWLEDGE PROBLEM — no central point knows everything (Hayek)
+
+  ── FREE-MARKET CAPITALISM ──
+     OPTIMIZES:  production efficiency + innovation via price signals
+     MECHANISM:  private ownership + voluntary exchange; PRICES aggregate dispersed knowledge so no central planner is needed; profit rewards meeting demand.
+     HOLDS:      Solves the knowledge problem well (prices coordinate millions of decisions); aligns incentive with production; drives innovation. Empirically lifts aggregate output.
+     BREAKS:     Externalities (pollution, depletion) it doesn't price; concentrates wealth/power over time; under-provides public goods; treats some human needs as unprofitable. Markets optimize what's PRICED, not what MATTERS — the gap is everything outside the price.
+     HARM EDGE:  Unchecked → monopoly capture, regulatory capture, inequality that corrodes the political system that's supposed to check it.
+
+  ── SOCIALISM (social-democratic / mixed) ──
+     OPTIMIZES:  broad welfare + reduced inequality, market kept but bounded
+     MECHANISM:  markets for production + STATE redistribution and public provision (health, education) + regulation of externalities. Keeps price signals, softens market outcomes.
+     HOLDS:      Keeps the knowledge-problem solution (markets) while addressing capitalism's break (externalities, inequality, public goods). Empirically: Nordic models combine high output with low inequality — the most robust real-world template by many measures.
+     BREAKS:     Tax/transfer creates incentive drag at the margins; requires high-trust, high-competence institutions to run; can ossify; expensive, vulnerable to demographic/fiscal strain. A balancing act, not a stable equilibrium — needs constant re-tuning.
+     HARM EDGE:  Mild relative to the extremes — its failure mode is stagnation/fiscal crisis, not terror.
+
+  ── CENTRAL-PLANNING COMMUNISM (state-socialist, e.g. USSR model) ──
+     OPTIMIZES:  equality + abolition of private capital via central control
+     MECHANISM:  state owns the means of production; a central plan replaces prices to allocate resources; distribution by plan, not market.
+     HOLDS:      Can mobilize resources fast for a few BIG legible goals (war, heavy industry, literacy) — real historical successes at coarse-grained mobilization.
+     BREAKS:     HITS THE KNOWLEDGE PROBLEM HEAD-ON and loses: no central plan can compute the dispersed information prices aggregate → chronic misallocation, shortage, queues. AND hits the incentive invariant: no profit/price signal → low productivity, no innovation. Both stubborn invariants break it. This is the strongest BREAK in the set — mechanism-level, not just execution.
+     HARM EDGE:  SEVERE: concentrating ALL economic + political power in one center has repeatedly enabled mass coercion (the power has no counterweight). The harm isn't incidental — removing the market also removes a check on the state. Flagged hard.
+
+  ── ANARCHISM / FULLY DECENTRALIZED ──
+     OPTIMIZES:  maximal individual autonomy, no coercive central authority
+     MECHANISM:  voluntary association + mutual aid; no state monopoly on force; coordination by horizontal agreement.
+     HOLDS:      Real at SMALL scale + high trust (intentional communities, some commons — Ostrom showed commons CAN self-govern). Honors autonomy; no central tyranny possible.
+     BREAKS:     Hits the SCALE wall: coordination + defense + large public goods need some binding authority; without it, either collapses into disorder or re-grows a power center informally. The template doesn't survive scale-up — same magnitude-transition break as the ladder's other walls.
+     HARM EDGE:  Power vacuum tends to get filled by whoever's most willing to use force — can invert into warlordism.
+
+  ── TECHNOCRACY / AI-ADMINISTERED ──
+     OPTIMIZES:  optimized outcomes via expert/algorithmic decision
+     MECHANISM:  decisions delegated to experts or algorithms optimizing measured objectives; data-driven allocation.
+     HOLDS:      Genuinely better at NARROW, well-specified, measurable problems (traffic flow, grid load, logistics) — real efficiency where the objective is clear and agreed.
+     BREAKS:     BREAKS on the VALUE problem: optimization needs an objective, and WHO SETS THE OBJECTIVE + whose values it encodes is not a technical question — it's political, and hiding it inside an algorithm doesn't remove it, it CONCEALS it. Also Goodhart: optimize a metric and it stops measuring what you wanted. 'Best' is undefined without contested values.
+     HARM EDGE:  SEVERE + subtle: algorithmic governance can launder political choices as 'neutral optimization,' removing accountability + entrenching whoever set the objective. The concealment of the value-choice IS the danger.
+
+================================================================================
+VERDICT — the method REFUSES 'which is best' and reports what it CAN earn
+================================================================================
+ * NO 'BEST' — earned: 'best' depends on values (liberty vs equality vs welfare vs
+   stability) that NO MECHANISM adjudicates. The method returns UNDETERMINED on
+   'best,' loudly. Anyone selling you a 'best system' is authoring values as if
+   they were mechanism. (Same seam as 'evolution has purpose.')
+ * WHAT IS EARNED — the two invariants every system is tested against:
+   - KNOWLEDGE PROBLEM: prices solve it; central planning fails it (mechanism-level).
+   - INCENTIVES: systems that align reward with contribution outproduce those that don't.
+   These two predict the strongest BREAK (central planning) without any value-judgment.
+ * THE PATTERN: every system OPTIMIZES something and the GAP is what it doesn't price/
+   count/check. Capitalism's gap = externalities+concentration. Planning's gap =
+   dispersed knowledge+incentive. Technocracy's gap = WHO SETS THE OBJECTIVE.
+   The break is always at what the template can't see — same as every ladder.
+ * MIXED systems (social-democratic) are the most EMPIRICALLY ROBUST not because
+   they're 'best' but because they keep the knowledge-problem solution (markets)
+   while patching the worst breaks (externalities, inequality) — a re-tuned balance,
+   not a solved equilibrium. Earned as 'most robust observed,' NOT as 'best.'

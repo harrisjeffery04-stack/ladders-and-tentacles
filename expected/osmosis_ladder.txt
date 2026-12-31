@@ -1,0 +1,95 @@
+========================================================================
+OSMOSIS LADDER — above the wall: the organism as a city of agents
+========================================================================
+
+THE CITIZENS (each cell = real job [anchor] + city role [narrative]):
+
+  NEURON
+    JOB (anchor)     : transmit electrochemical signals
+    CITY ROLE (story): the messenger / phone line
+    SIGNAL TEMPLATE  : must be able to -> action potential, neurotransmitter release, synaptic address
+
+  WHITE_BLOOD_CELL
+    JOB (anchor)     : detect+destroy pathogens
+    CITY ROLE (story): the cop (Osmosis Jones himself)
+    SIGNAL TEMPLATE  : must be able to -> antigen recognition, chemotaxis, cytokine call-for-backup
+
+  RED_BLOOD_CELL
+    JOB (anchor)     : carry O2 / CO2
+    CITY ROLE (story): the delivery truck
+    SIGNAL TEMPLATE  : must be able to -> hemoglobin bind/release, pressure-driven transport
+
+  MUSCLE_CELL
+    JOB (anchor)     : contract -> force/motion
+    CITY ROLE (story): the laborer / engine
+    SIGNAL TEMPLATE  : must be able to -> calcium trigger, actin-myosin stroke
+
+  EPITHELIAL
+    JOB (anchor)     : barrier + selective transport
+    CITY ROLE (story): the wall / customs gate
+    SIGNAL TEMPLATE  : must be able to -> tight-junction seal, selective channel permits
+
+  HEPATOCYTE
+    JOB (anchor)     : detoxify + metabolize (liver)
+    CITY ROLE (story): the waste-treatment plant
+    SIGNAL TEMPLATE  : must be able to -> enzyme conjugation, metabolic conversion
+
+  BETA_CELL
+    JOB (anchor)     : sense glucose, secrete insulin
+    CITY ROLE (story): the dispatcher / thermostat
+    SIGNAL TEMPLATE  : must be able to -> glucose sensing, hormone broadcast
+
+  FIBROBLAST
+    JOB (anchor)     : build structural matrix (collagen)
+    CITY ROLE (story): the construction crew
+    SIGNAL TEMPLATE  : must be able to -> matrix secretion, wound-site migration
+
+  STEM_CELL
+    JOB (anchor)     : differentiate into needed type
+    CITY ROLE (story): the apprentice / blank hire
+    SIGNAL TEMPLATE  : must be able to -> signal-reading, fate commitment
+
+========================================================================
+THE CLIMB ABOVE THE WALL (cell -> THE CITY):
+
+  L6 — single cell
+     template: genome, metabolism, membrane
+     >>> (the wall, crossed)
+     capacity: autonomous living unit
+
+  L7 — specialized cell (citizen)
+     template: differentiation, a JOB, signal I/O
+     >>> single-cell template insufficient: cells SPECIALIZE, take jobs
+     capacity: division of labor — each cell a role
+
+  L8 — tissue (neighborhood)
+     template: many same-type cells, shared function, local coordination
+     >>> single citizen insufficient: must COORDINATE many of a kind
+     capacity: organ-scale function from repeated agents
+
+  L9 — organ (city district)
+     template: multiple tissues, integrated sub-function, blood/nerve supply
+     >>> one tissue insufficient: must INTEGRATE tissue types
+     capacity: a complete bodily service (pump, filter, compute)
+
+  L10 — organism (THE CITY)
+     template: all organs, circulatory+nervous integration, homeostasis whole
+     >>> one organ insufficient: must INTEGRATE all into one regulated whole
+     capacity: a unified living individual — the body-as-city (Osmosis Jones)
+
+========================================================================
+READING:
+ * Above the wall, the SAME transition-logic continues: each level's
+   template becomes insufficient and must integrate the prior agents
+   into a higher-order whole. cell->tissue->organ->ORGANISM(city).
+ * Here anthropomorphism is nearly LITERAL: cells really do have jobs,
+   signals, defense, transport. The Osmosis Jones city is barely a
+   stretch — it maps real division-of-labor with little distortion.
+ * SEAM still held: the JOB is the real function (anchor). The CITIZEN
+   is the authored story. Cells enact their roles MECHANICALLY — they
+   do not feel the job, they perform it. Signal-template = RBTT: what
+   each agent must be able to 'say' to do its job. That's the city's
+   language, grounded in real signaling.
+ * THE CITY = the topological view of the organism: whole seen at once,
+   every agent's role legible. Not one-cell FPS. Exactly the flip Jeff
+   has been building toward — the whole in the dot, the body in the cell.

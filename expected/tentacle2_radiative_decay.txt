@@ -1,0 +1,10 @@
+TENTACLE 2 — Radiative Decay (C-H stretch)
+v=0->v=1 gap : 2789.3 cm-1   nu = 8.3622e+13 Hz
+----------------------------------------------------
+  mu (Debye)      A (s^-1)    tau (ms)
+        0.05     1.702e+01       58.77
+         0.1     6.806e+01       14.69
+         0.2     2.722e+02        3.67
+         0.3     6.126e+02        1.63
+----------------------------------------------------
+tau is CONDITIONAL on the transition dipole (author input, not sourced from C-H).

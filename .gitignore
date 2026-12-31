@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+# files the engines write when run inside the repo
+*.db
+*.npy
+verify_report.txt

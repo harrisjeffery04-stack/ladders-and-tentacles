@@ -1,0 +1,33 @@
+================================================================
+TENTACLE #3 — THE CLIMB: C-H bond -> METHANE (CH4)
+================================================================
+ROOT (baseline, 1 lone C-H bond):
+   invariant fingerprint = 2900 cm^-1
+   v0->v1 predicted band = 2789 cm^-1
+----------------------------------------------------------------
+CLIMB (assemble methane, tetrahedral):
+   H-C-H angle (computed) = 109.5 deg
+   C-H bond length set    = 1.087 Angstrom
+   4 C-H bonds, equivalent by symmetry
+----------------------------------------------------------------
+CLIMB consequence — the lone-bond fingerprint SPLITS:
+   symmetric  (A1) stretch  ~ 2917 cm^-1
+   asymmetric (T2) stretch  ~ 3019 cm^-1
+   (4 coupled bonds in Td symmetry -> sym + triply-degenerate asym)
+----------------------------------------------------------------
+CHECK + HOLD/BREAK:
+LADDER for attribute: 'C-H invariant + eagerness'
+  [HELD ] molecule  CH4 stretch avg    predicted=2968.0 confirmed=2968.0
+  [HELD ] molecule  HCH angle          predicted=109.5 confirmed=109.5
+  [HELD ] molecule  CH4 reactivity     predicted=low confirmed=low
+  --> attribute held across all checked rungs (verified rooting)
+----------------------------------------------------------------
+READING THE RESULT:
+  * Invariant: the ~2900 fingerprint SURVIVED the climb but SPLIT into
+    sym+asym — the remnant persists, but the dimension added structure.
+  * Geometry: tetrahedral 109.5 reproduced from first principles. HELD.
+  * Eagerness: the atoms are eager, but in METHANE the valences are
+    FILLED -> eagerness is SPENT. The attribute did NOT carry to the
+    whole molecule. THIS IS THE CONTEXTUAL BOUNDARY — and it's DATA:
+    'eager' is an ATOMIC attribute, quenched by saturation. The climb
+    found exactly where the rooting's context changes.

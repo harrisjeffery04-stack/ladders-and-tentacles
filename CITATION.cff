@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Ladders & Tentacles: the code behind the reels"
+type: software
+authors:
+  - family-names: Harris
+    given-names: Jeffery
+    affiliation: "Geppetto Works (a DBA of Ile Aje LLC)"
+license: Apache-2.0
+date-released: 2026-12-30
+abstract: "The ladder and tentacle engines run on screen in the Ladders & Tentacles reel series (Parts 1-20), with reference outputs so anyone can re-run them and compare."
+keywords:
+  - ladder method
+  - anchored method
+  - reproducibility
+  - chemistry

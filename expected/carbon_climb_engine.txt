@@ -1,0 +1,24 @@
+[climb] ran 12 compounds in 0.001s: 10 HELD, 2 BROKE
+--------------------------------------------------------------------
+  [HELD ] ethane        C2H6   pi=0  pred=low      conf=low
+  [HELD ] methane       CH4    pi=0  pred=low      conf=low
+  [BROKE] methanol      CH3OH  pi=0  pred=low      conf=moderate
+  [HELD ] propane       C3H8   pi=0  pred=low      conf=low
+  [HELD ] ethylene      C2H4   pi=1  pred=high     conf=high
+  [HELD ] formaldehyde  CH2O   pi=1  pred=high     conf=high
+  [HELD ] propene       C3H6   pi=1  pred=high     conf=high
+  [HELD ] CO            CO     pi=2  pred=high     conf=high
+  [BROKE] CO2           CO2    pi=2  pred=high     conf=low
+  [HELD ] acetylene     C2H2   pi=2  pred=high     conf=high
+  [HELD ] butadiene     C4H6   pi=2  pred=high     conf=high
+  [HELD ] benzene       C6H6   pi=3  pred=high     conf=moderate
+--------------------------------------------------------------------
+CONTEXTUAL BOUNDARIES FOUND (the valuable data):
+  * methanol: BOUNDARY: prediction missed — contextual factor beyond pi-count.
+  * CO2: BOUNDARY: CO2 has 2 pi bonds but is LOW reactivity. The simple "pi=reactive" rooting BREAKS here: the C=O bonds are polar and fully satisfied; CO2 is thermodynamically stable. Pi-count alone is insufficient; bond polarity/stability overrides. REAL DATA.
+--------------------------------------------------------------------
+READING: the pi-count rooting (verified on methane/ethylene) holds
+across most hydrocarbons but BREAKS at CO2 — where bond polarity and
+thermodynamic stability override raw pi-count. That break is exactly
+the method working: it found where the simple attribute needs a deeper
+anchor (polarity/stability), and flagged it as data, not failure.

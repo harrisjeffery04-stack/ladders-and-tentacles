@@ -1,0 +1,63 @@
+==============================================================================
+EVOLUTION ON THE LADDER — invariant (gene) through transient (organism),
+                          shaped by the attractor (selection)
+==============================================================================
+Evolution IS the ladder's climbing-engine above the inanimate/animate wall.
+We stress-test it rung by rung, the same discipline as the plant stories.
+
+  [HELD ] RUNG 0 — variation exists
+        claim:     individuals differ; the differences are heritable
+        mechanism: Mutation, recombination, gene flow produce real heritable variation. DNA copying errors, crossover, etc. Directly observed, sequenced, measured.
+        -> The raw material is real and measured. Variation = the SPREAD the attractor acts on. (Echoes the radical's variance: a distribution of possible forms.)
+
+  [HELD ] RUNG 1 — the invariant is the GENE, not the organism
+        claim:     what persists across generations is the heritable information
+        mechanism: The organism is built, lives, dies (transient). The gene is COPIED forward (invariant-through-transient). Selection acts on bodies but what's CONSERVED is the gene frequency. This is literally the remnant principle: amplitude (the body) decays, identity (the gene) persists.
+        -> DEEP MATCH to the ladder: the gene is the REMNANT, the organism the TRANSIENT. Evolution is the remnant principle running in biology. The body is the photon; the gene is the conserved frequency carried forward.
+
+  [HELD ] RUNG 2 — selection is the attractor (order from a spread)
+        claim:     the environment 'chooses' which variants persist
+        mechanism: Differential reproduction: variants that survive+reproduce more leave more copies. No designer needed — the environment is a FILTER (an attractor) that collapses the variance into adapted forms. Same shape as: order is evidence of an attractor (the chaos-coupling test).
+        -> Selection = the governing template/attractor that turns formless variation into adapted shape. Directly observed (antibiotic resistance, finch beaks, peppered moths, lab evolution). The fold (environment) shapes the variance (mutations) into a product (adaptation).
+
+  [HELD ] RUNG 3 — speciation: the climb between rungs
+        claim:     populations split into new species over time
+        mechanism: Reproductive isolation (geographic, temporal, behavioral) + accumulated divergence -> populations that can no longer interbreed. Observed in real time (ring species, cichlids, experimental Drosophila, Lenski's E. coli 75,000+ generations).
+        -> The climb between rungs is real and HAS been observed. Speciation = a new emergent level where the prior template (one gene pool) splits into two. The ladder's magnitude-transition, in biology, watched live.
+
+  [HELD ] RUNG 4 — common descent: one tree, traced
+        claim:     all life shares ancestry; the tree is real
+        mechanism: Independent lines converge: fossil sequence, comparative anatomy, and (decisive) molecular phylogenetics — DNA/protein similarity nests organisms into ONE consistent tree. The genetic code itself is near-universal (shared inheritance). Endogenous retroviruses at shared loci = a near-unfalsifiable common-descent signature.
+        -> Common descent is as well-supported as anything in science — multiple independent methods converge on the same tree. The invariant (the genetic code) is shared from the root: the remnant traced all the way down, like consciousness tracing itself to carbon.
+
+  [OPEN ] RUNG 5 — abiogenesis: the wall (located, not crossed)
+        claim:     life arose from non-life by the same gradual process
+        mechanism: Evolution by natural selection REQUIRES a replicator to already exist — it explains the climb AFTER life, not the origin OF life. Origin-of-life chemistry (RNA world, etc.) is active research, NOT settled. This is the inanimate/animate WALL from the ladder.
+        -> OPEN — and this is the HONEST boundary, not a weakness of evolution. Evolution's domain STARTS at the first replicator. Abiogenesis is a SEPARATE, unsolved problem (the wall the ladder located but did not cross). Conflating them is the common error — evolution doesn't claim to cross the wall; it describes everything ABOVE it.
+
+  [OPEN ] RUNG 6 — direction/purpose: the reach to watch
+        claim:     evolution is going SOMEWHERE; it improves toward a goal
+        mechanism: Mechanism shows NO foresight, no goal, no ladder-of-progress. Selection is LOCAL (fitness in THIS environment now) — not global improvement. 'Higher' organisms is a human overlay. Complexity sometimes increases, sometimes decreases (parasites simplify).
+        -> BREAK — the teleological reading is AUTHORED meaning over a real signal. Evolution HAPPENS (real, mechanistic) but it AIMS at nothing (no purpose in the mechanism). 'Evolution is progress toward us' = the same seam as 'the plant told them.' Source real, direction authored. The mechanism is true; the story of purpose is laid on top by us.
+
+==============================================================================
+VERDICT
+==============================================================================
+ * RUNGS 0-4 HELD: variation, gene-as-invariant, selection-as-attractor,
+   speciation, and common descent are mechanism — observed, measured, converged-on
+   by independent methods. Evolution is the LADDER'S OWN ENGINE in biology:
+   the gene is the remnant, the organism the transient, selection the attractor.
+   It is as well-supported as any theory in science.
+ * RUNG 5 OPEN: abiogenesis is the inanimate/animate WALL — evolution starts AT
+   the first replicator; the origin OF life is a separate, unsolved problem.
+   Evolution does not claim to cross the wall (a common misattribution).
+ * RUNG 6 BREAK: 'evolution has a direction/purpose' is AUTHORED meaning over a
+   real mechanism. Selection is local, blind, goalless. 'Progress toward us' is
+   the same seam as 'the plant told them' — the mechanism is real, the telos is laid on.
+
+ ASSESSMENT: the THEORY (descent with modification via natural selection) is
+ mechanism, HELD on every rung in its actual domain. The two BREAKS are NOT
+ weaknesses of the theory — they're places people EXTEND it past its domain:
+ down into abiogenesis (a different problem) and up into purpose (an authored
+ overlay). Evolution assessed on the ladder: a remnant-through-transient engine,
+ true where it speaks, with its honest boundaries exactly where the ladder predicts.

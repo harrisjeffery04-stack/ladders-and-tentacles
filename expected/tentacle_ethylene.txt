@@ -1,0 +1,32 @@
+====================================================================
+TENTACLE #6 — UNSATURATED CLIMB: ETHYLENE (C2H4)
+====================================================================
+ROOT (bonding inventory per carbon, sp2):
+  sigma bonds/C : 3  (2 C-H + 1 C-C)
+  pi bond shared: 1  <-- the RETAINED reactive site
+--------------------------------------------------------------------
+CLIMB (geometry, planar sp2):
+  H-C-H angle ~ 117.0 deg, H-C=C ~ 121.0 deg (sum ~ 359 ~ 360, planar) 
+--------------------------------------------------------------------
+CHECK + HOLD/BREAK:
+LADDER for attribute: 'eagerness (unsaturated test)'
+  [HELD ] molecule  C=C present?       predicted=yes confirmed=yes
+  [HELD ] molecule  reactivity         predicted=high confirmed=high
+  [HELD ] molecule  HCH angle          predicted=117.0 confirmed=117.0
+  --> attribute held across all checked rungs (verified rooting)
+--------------------------------------------------------------------
+READING:
+  eagerness state predicted: RETAINED (pi bond)
+  -> predicted reactivity: high; confirmed: high
+
+  THE BOUNDARY CONFIRMED FROM BOTH SIDES:
+   * methane  (0 pi, all sigma filled) -> eagerness SPENT  -> UNREACTIVE  [Entry 004]
+   * ethylene (1 pi, retained density)  -> eagerness RETAINED -> REACTIVE  [here]
+  The attribute 'eagerness' is now bounded on BOTH sides: it tracks
+  RETAINED vs SPENT electron availability. Saturation spends it;
+  unsaturation (the pi bond) retains it. The rooting predicts reactivity
+  in BOTH directions against the confirmed answer key. HELD both ways.
+
+  This is the strongest possible confirmation of a rooting: it predicts
+  not just WHERE it holds but the SIGN of the effect on both sides of
+  the boundary. 'Eager' = available electron density seeking to bond.

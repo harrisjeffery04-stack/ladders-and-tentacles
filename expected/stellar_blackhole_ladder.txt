@@ -1,0 +1,97 @@
+==============================================================================
+STELLAR ENDPOINTS + BLACK HOLES
+==============================================================================
+
+STELLAR DEATH — the degeneracy-pressure cascade [ESTABLISHED]:
+
+  WHITE DWARF  (< ~8 Msun)
+     supported by: ELECTRON degeneracy pressure halts collapse
+     fails at    : Chandrasekhar limit ~1.4 Msun (above it, electron pressure fails)
+     remnant     : C/O core, Earth-sized, cooling forever
+
+  NEUTRON STAR  (~8-20 Msun)
+     supported by: NEUTRON degeneracy pressure halts collapse
+     fails at    : TOV limit ~2-3 Msun (above it, neutron pressure fails)
+     remnant     : ~20 km, nuclear density, pulsars/magnetars observed
+
+  BLACK HOLE  (> ~20-25 Msun)
+     supported by: NOTHING halts collapse — no known pressure exceeds gravity here
+     fails at    : past the event horizon, GR predicts a singularity (where GR breaks)
+     remnant     : event horizon + (GR says) singularity; observed via M87*, Sgr A*, LIGO mergers
+
+------------------------------------------------------------------------------
+THE TEMPLATE CASCADE (ties to the ladder's core theme):
+  Stellar death = a CASCADE of governing templates, each FAILING in turn as
+  mass wins. Fusion pressure fails -> electron degeneracy takes over ->
+  fails at Chandrasekhar -> neutron degeneracy takes over -> fails at TOV ->
+  gravity wins outright -> black hole. Each 'template' holds until its
+  threshold, then hands off to the next, deeper one. THE SAME hand-off
+  structure as EM->gravity, as eagerness->saturation. The boundary where
+  each template FAILS is the magnitude transition. Black hole = the rung
+  where ALL known counter-templates have failed.
+
+==============================================================================
+BLACK HOLE — established properties:
+
+  [no_hair]
+     a black hole is fully described by just 3 numbers: MASS, SPIN, CHARGE.
+     everything else about what fell in is lost to outside view. (the
+     ultimate remnant: identity stripped to 3 invariants — echoes the
+     Z/remnant floor)
+
+  [hawking_radiation]
+     THEORY (Hawking 1974, widely accepted, not yet directly observed): BHs
+     slowly radiate and evaporate. ties thermodynamics to gravity.
+
+  [observed]
+     event horizons imaged (M87*, Sgr A* by EHT); mergers detected
+     (LIGO/Virgo gravitational waves). black holes are OBSERVED, established
+     real.
+
+==============================================================================
+SERIOUS THEORIES — STRESS-TESTED (entertained + tested, NOT adopted):
+
+  >>> INFORMATION PARADOX
+     CLAIM: does information that falls into a BH get destroyed (violating
+     quantum mechanics) or preserved (violating GR's no-hair)?
+     STATUS: OPEN — genuine unsolved tension between QM and GR
+     STRESS-TEST: HOLDS as a real paradox: both pillars (QM unitarity, GR
+     no-hair) are established, and they CONFLICT here. This is exactly a
+     TEMPLATE-BREAK: the two governing templates (quantum, gravitational)
+     are each sufficient alone but INSUFFICIENT TOGETHER at the horizon. The
+     break IS the data — it marks where a deeper template (quantum gravity)
+     is required. Does not resolve it; LOCATES it precisely.
+
+  >>> HOLOGRAPHIC PRINCIPLE
+     CLAIM: all info in a volume is encoded on its 2D boundary; BH entropy ~
+     horizon AREA (not volume).
+     STATUS: THEORY — serious ('t Hooft, Susskind, Bekenstein-Hawking entropy), not proven
+     STRESS-TEST: PARTIALLY HOLDS: the AREA-entropy law (Bekenstein-Hawking)
+     is solid theory with strong derivation. The full "reality is a
+     hologram" claim is unproven extrapolation. STRESS-TEST VERDICT: keep
+     the area law (rooted), flag the cosmic-hologram claim as REACH. Same
+     discipline as the Ifa-256: take the structural result, leave the
+     metaphysical extrapolation.
+
+  >>> FIREWALL
+     CLAIM: the horizon may be a "firewall" of high-energy quanta, not
+     smooth empty space.
+     STATUS: THEORY — proposed to save information; controversial
+     STRESS-TEST: CONTESTED: it trades one violation for another (breaks the
+     equivalence principle to save unitarity). STRESS-TEST VERDICT: a
+     candidate, not a resolution — it relocates the break rather than
+     closing it. Mark as live debate.
+
+==============================================================================
+READING:
+ * Black hole = the rung where ALL known counter-templates (fusion, electron
+   degeneracy, neutron degeneracy) have FAILED in cascade. Gravity wins outright.
+ * The no-hair theorem = the ultimate REMNANT: a BH stripped to 3 invariants
+   (mass, spin, charge) — echoes the atom's Z-remnant floor. Identity reduced
+   to the irreducible. Same structure, opposite end of the ladder.
+ * The information paradox = a real TEMPLATE-BREAK: QM and GR each hold alone,
+   conflict together at the horizon. The break LOCATES where quantum gravity
+   is needed. Your method's signature: the break is the data, marks the wall.
+ * Theories stress-tested, not adopted (per Jeff's frame): area-law kept,
+   cosmic-hologram flagged reach; firewall = relocates not resolves. Same
+   discipline as every rung — take the rooted result, mark the extrapolation.

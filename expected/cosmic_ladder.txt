@@ -1,0 +1,71 @@
+============================================================================
+COSMIC LADDER — natural organization of matter (atom -> cosmic web)
+============================================================================
+
+ [REAL ] L2 — molecule   [1e-9 m]
+        governing template: covalent bonding (EM)
+        composition       : atoms sharing electrons
+        data we have      : spectroscopy, bond energies
+
+ [REAL ] L6 — condensed matter / mineral grain   [1e-6..1e-3 m]
+        governing template: lattice bonding, crystallization (EM)
+        composition       : ordered atomic lattices
+        data we have      : crystallography, phase diagrams
+
+ [REAL ] L7 — planetesimal / asteroid   [1e3..1e6 m]
+        governing template: GRAVITY begins to dominate over material strength
+        composition       : rock/metal/ice aggregates
+        data we have      : meteorite composition, density, spectra
+
+ [REAL ] L8 — planet   [1e6..1e8 m]
+        governing template: GRAVITY -> hydrostatic equilibrium (rounds the body)
+        composition       : differentiated: core / mantle / crust / atmosphere
+        data we have      : mass, radius, density, atmospheric+surface spectra, seismology
+
+ [REAL ] L9 — star   [1e8..1e12 m]
+        governing template: GRAVITY vs NUCLEAR FUSION pressure (hydrostatic balance)
+        composition       : H/He plasma, fusion core -> radiative -> convective -> photosphere
+        data we have      : HR diagram, spectral class OBAFGKM, luminosity, mass-luminosity relation
+
+ [REAL ] L10 — stellar system   [1e12..1e16 m]
+        governing template: GRAVITY: orbital mechanics (Kepler/Newton)
+        composition       : star(s) + planets + belts + Oort-type cloud
+        data we have      : orbital elements, exoplanet catalogs, resonances
+
+ [REAL ] L11 — galaxy   [1e18..1e21 m]
+        governing template: GRAVITY at scale + dark matter halo
+        composition       : 1e8..1e12 stars + gas + dust + central black hole + DM halo
+        data we have      : rotation curves, morphology (Hubble sequence), stellar populations
+
+ [REAL ] L12 — galaxy cluster   [1e22..1e23 m]
+        governing template: GRAVITY: bound clusters, intracluster medium
+        composition       : 100s-1000s of galaxies + hot intracluster gas + DM
+        data we have      : X-ray gas, gravitational lensing, velocity dispersion
+
+ [REAL ] L13 — cosmic web   [>1e24 m]
+        governing template: GRAVITY vs cosmic expansion (filaments + voids)
+        composition       : clusters strung on filaments around vast voids
+        data we have      : galaxy redshift surveys, the large-scale structure / CMB seeds
+
+ [REACH] LK — [Kardashev: civilization harnessing these]   [varies]
+        governing template: VALUES/coordination (the civilization, not the body)
+        composition       : a civilization controlling planetary/stellar energy
+        data we have      : ASPIRATIONAL — the bodies are real; a civilization harnessing them is unproven
+
+============================================================================
+THE GOVERNING-TEMPLATE HANDOFF (the real structural finding):
+ * SMALL scales: the integrating template is ELECTROMAGNETIC
+   (valence, bonding, lattices). Charge-based.
+ * A TRANSITION REGION (planetesimal): GRAVITY overtakes material
+   strength as the dominant integrating force. The template HANDS OFF.
+ * LARGE scales: the integrating template is GRAVITY (+ nuclear fusion
+   providing the counter-pressure in stars). Mass-based.
+ * SAME STRUCTURAL ROLE throughout: a governing template decides whether
+   matter coheres into the next order. Only the FORCE changes hands
+   (EM -> gravity) at the scale where mass outweighs charge effects.
+   Eagerness(valence) and gravity are the SAME ROLE at different scales.
+
+ * HONEST: every rung here EXCEPT Kardashev is ESTABLISHED, data-rich
+   science. Jeff was right — these scale cleanly with real data. The
+   ONLY reach is a CIVILIZATION harnessing them, not the bodies themselves.
+   Prior marking corrected: the star is real; the Dyson sphere is the reach.

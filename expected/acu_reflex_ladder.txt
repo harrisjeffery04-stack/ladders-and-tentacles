@@ -1,0 +1,68 @@
+================================================================================
+ACUPUNCTURE — what is it actually touching under the wrong name?
+================================================================================
+  [HELD ] A0 — sticking needles in specific body points changes how you feel
+        claim:     needling points relieves pain / changes physiology
+        substrate: REAL measurable effects: needling triggers local + central responses — endorphin/enkephalin release, local blood flow change, A-delta fiber stimulation, descending pain inhibition, measurable fMRI changes. The INTERVENTION does something physiological.
+        -> HELD: the act of needling produces real, measured neurophysiological effects. Something happens.
+
+  [PART ] A1 — it relieves pain (the strongest real claim)
+        claim:     acupuncture reduces certain pains
+        substrate: Clinical evidence: modest but REAL effect for some chronic pain (low-back, neck, knee OA, tension headache, migraine prophylaxis) above no-treatment. BUT effect size is moderate and much of it is shared with PLACEBO/context.
+        -> PARTIAL HELD: real modest analgesic effect for specific pains, mechanistically plausible (endorphins, gate-control, descending inhibition). The pain relief is the part that survives.
+
+  [BREAK] A2 — point SPECIFICITY: the exact ancient points matter
+        claim:     the specific meridian points are special; wrong spots don't work
+        substrate: THIS IS WHERE IT BREAKS: large sham-controlled trials show needling 'wrong' (non-point) locations often works about AS WELL as 'real' points. The effect is real; the MAP is not load-bearing. 'Toothpick'/non-penetrating sham often matches real needling.
+        -> BREAK — the EFFECT survives but the SPECIFIC POINT MAP does not. The meridian diagram is not doing the work; non-specific needling + context is. Real lever, wrong map (same as nadis).
+
+  [BREAK] A3 — QI flowing in MERIDIANS
+        claim:     qi energy flows through meridian channels; needling unblocks it
+        substrate: No anatomical meridians, no measured qi. Meridians don't map to nerves/vessels. What's actually modulated is known neurophysiology (nerves, endorphins, blood flow).
+        -> BREAK — authored. Same seam as prana/nadis: real EFFECTS, authored ENERGY (qi) and authored ANATOMY (meridians). The explanation is the myth; the needling effect is real.
+
+================================================================================
+REFLEXOLOGY — what is it actually touching under the wrong name?
+================================================================================
+  [HELD ] R0 — foot/hand massage feels good and relaxes you
+        claim:     working the feet/hands produces relaxation
+        substrate: REAL: foot massage genuinely triggers relaxation (parasympathetic shift, reduced tension, pleasant touch -> oxytocin/calming). Manual touch has measurable calming effects.
+        -> HELD: the MASSAGE part is real and pleasant and mildly relaxing. Touch does something.
+
+  [PART ] R1 — it reduces stress / mild pain via relaxation
+        claim:     reflexology reduces stress and some discomfort
+        substrate: Modest evidence for relaxation/anxiety/some pain — but attributable to GENERAL massage + attention + relaxation, NOT anything reflexology-specific.
+        -> PARTIAL: the relaxation benefit is real but is just the benefit of any pleasant foot massage + caring attention. Nothing reflexology-specific needed to explain it.
+
+  [BREAK] R2 — foot ZONES MAP to distant ORGANS
+        claim:     specific foot zones correspond to and treat specific organs (liver zone, kidney zone...)
+        substrate: NO anatomical or physiological basis. No nerve/vascular connection routes a specific foot zone to a specific organ. Controlled tests: reflexologists can't diagnose organ conditions from feet above chance; 'wrong' zones work the same as 'right' ones.
+        -> BREAK — hard. The organ-zone MAP has no substrate and fails when tested. This is the core reflexology claim and it does NOT hold.
+
+  [BREAK] R3 — it treats/diagnoses organ disease
+        claim:     manipulating foot zones treats or diagnoses internal disease
+        substrate: No evidence reflexology treats or diagnoses any organ disease. This is the claim that, if believed, can cause real HARM (delayed real treatment).
+        -> BREAK + HARM FLAG — not just unsupported but potentially harmful if used to replace real diagnosis/treatment. The seam here has a safety edge.
+
+================================================================================
+VERDICT — the two SPLIT DIFFERENTLY (that's the finding)
+================================================================================
+ ACUPUNCTURE: the INTERVENTION is real (needling -> measured neurophysiology,
+   modest real pain relief), but POINT-SPECIFICITY and QI/MERIDIANS BREAK. Sham
+   points work nearly as well -> the effect is real, the MAP is not load-bearing.
+   => 'Real lever, wrong map.' Same shape as the nadis. Borrow the needling/
+      endorphin lever; drop the meridian diagram.
+
+ REFLEXOLOGY: the MASSAGE is real and relaxing (R0-R1), but the ORGAN-ZONE MAP
+   (R2-R3) — which is the ENTIRE distinctive claim — has NO substrate and FAILS
+   when tested, AND carries a HARM risk if used to diagnose/treat disease.
+   => Here there's almost no 'real lever' beyond 'a foot massage is nice.' The
+      distinctive claim is empty. This one breaks HARDER than acupuncture.
+
+ THE DIFFERENCE IS THE POINT: 'not there for what we call them' is TRUE for both,
+ but they're not there to DIFFERENT degrees. Acupuncture has a real physiological
+ lever under the wrong name (worth keeping, renamed: 'needling-induced analgesia').
+ Reflexology has only general-massage benefit under a wrong name + a false +
+ potentially harmful diagnostic map (keep the massage, discard the system).
+ The method doesn't rubber-stamp 'all tradition = real lever' — it MEASURES how
+ much real lever each one actually has. Acupuncture: substantial. Reflexology: thin.
